@@ -8,12 +8,6 @@ import (
 )
 
 type Config struct {
-    Database struct {
-        User     string `yaml:"user"`
-        Password string `yaml:"password"`
-        Host     string `yaml:"host"`
-        Name     string `yaml:"name"`
-    } `yaml:"database"`
     Server struct {
         Port string `yaml:"port"`
     } `yaml:"server"`
